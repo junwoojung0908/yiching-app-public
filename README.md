@@ -1,0 +1,1 @@
+https://yiching-app.vercel.app
