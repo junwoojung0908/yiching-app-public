@@ -1,6 +1,6 @@
 # 🌿 Yiching App
 
-Yiching (주역, I Ching) is an ancient Eastern philosophy of divination.  
+Yiching (주역, 周易) is an ancient Eastern philosophy of divination.  
 This web app interprets user questions through numbers and provides results based on hexagrams.  
 
 👉 **Live Demo:** [yiching-app.vercel.app](https://yiching-app.vercel.app)
